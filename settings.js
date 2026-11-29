@@ -4,7 +4,7 @@ window.STORE_SETTINGS = {
   shopName: "Shree Durga Jewellers",
   locationAddress: "Near Shiv Mandir, Deewan ke Badkagoan, Buxar, Bihar, India",
   phoneWhatsapp: "6202181028",
-  email: "amitkumarverma.1915@gmail.com",
+  email: "jewellersamitverma@gmail.com",
   openingHours: "10:00 AM - 6:00 PM",
   socialLinks: {
     instagram: "[SOCIAL LINKS]",
