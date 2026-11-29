@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shree Durga Jewelers | Gold & Silver Atelier</title>
+  <meta name="description"
+    content="Discover handcrafted gold and silver jewelry, verified hallmarks, purity guides, and personalized in-store service at our boutique showroom.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Pure CSS Stylesheet (Easy to edit) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo js-shop-name">[SHOP NAME]</a>
+
+      <nav class="main-nav">
+        <a href="#collection" class="nav-link active">Collection</a>
+        <a href="#hallmarks" class="nav-link">Hallmark Guide</a>
+        <a href="#visit" class="nav-link">Visit Store</a>
+        <a href="#about" class="nav-link">About Atelier</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#visit" class="btn-primary">Visit Our Store</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="home" class="hero-section">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Physical Store Showcase &amp; Catalog</span>
+        <h1 class="hero-title font-serif">Pure Gold &amp; Fine Silver, Verified with Transparency.</h1>
+        <p class="hero-desc">
+          Welcome to <strong class="js-shop-name">[SHOP NAME]</strong>. We craft and curate exquisite fine jewelry
+          defined by verified hallmark purity, time-honored bench craftsmanship, and warm, attentive customer service at
+          our physical showroom.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#collection" class="btn-primary" onclick="setFilter('Gold')">Explore Gold Jewelry</a>
+          <a href="#collection" class="btn-secondary" onclick="setFilter('Silver')">Explore Silver Jewelry</a>
+          <a href="#visit" class="btn-secondary">Visit Our Store</a>
+        </div>
+
+        <div style="font-size: 12px; color: var(--text-light); display: flex; gap: 20px; flex-wrap: wrap;">
+          <span>✓ 22K &amp; 18K Verified Gold</span>
+          <span>✓ 925 Solid Sterling Silver</span>
+          <span>✓ In-Store Loupe Inspection</span>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <img src="images/hero_atelier.jpg" alt="Gold and silver fine jewelry showcase">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== THREE PRINCIPLES ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Our Guiding Philosophy</span>
+        <h2 class="section-title font-serif">Trust, Transparency, and Respect</h2>
+        <p class="section-desc">Fine jewelry represents milestones and memories. We honor that through metallurgical
+          clarity and unhurried retail hospitality.</p>
+      </div>
+
+      <div class="principles-grid">
+        <div class="principle-card">
+          <span style="font-size: 24px;">🛡️</span>
+          <h3 class="font-serif">Verified Hallmarks &amp; Purity</h3>
+          <p>Every precious metal piece is stamped with authentic fineness marks. Calibrated 10x jeweler loupes are
+            always on hand in our store so you can inspect stamps yourself.</p>
+        </div>
+
+        <div class="principle-card">
+          <span style="font-size: 24px;">✨</span>
+          <h3 class="font-serif">Handcrafted Gold &amp; Silver</h3>
+          <p>From traditional 22K filigree wirework to contemporary hand-hammered 925 sterling silver cuffs, our pieces
+            feature substantial weight, smooth comfort, and lasting permanence.</p>
+        </div>
+
+        <div class="principle-card">
+          <span style="font-size: 24px;">🤝</span>
+          <h3 class="font-serif">Warm, Unhurried Service</h3>
+          <p>We operate with zero sales pressure. Whether you are trying on pieces, asking about metal care, or seeking
+            a custom sizing adjustment, you are treated with courteous hospitality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== COLLECTION & CATALOG ==================== -->
+  <section id="collection" class="section"
+    style="background: #ffffff; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Showcase Collection</span>
+        <h2 class="section-title font-serif">Gold &amp; Silver Fine Jewelry</h2>
+        <p class="section-desc">Browse our current physical showroom selection. Select any piece to view verified purity
+          specifications or send an inquiry.</p>
+      </div>
+
+      <!-- Filter and Search Bar -->
+      <div class="filter-bar">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="All">All Pieces</button>
+          <button class="filter-btn" data-filter="Gold">Gold Jewelry</button>
+          <button class="filter-btn" data-filter="Silver">Silver Jewelry</button>
+        </div>
+
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="Search piece name, metal, purity...">
+        </div>
+      </div>
+
+      <!-- Dynamic Product Grid (Populated by app.js) -->
+      <div id="product-grid" class="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== HALLMARK & PURITY GUIDE ==================== -->
+  <section id="hallmarks" class="section">
+    <div class="container">
+      <div
+        style="background: var(--bg-card); border: 1px solid var(--border-color); padding: 48px; border-radius: var(--radius);">
+        <div style="display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; align-items: center;">
+          <div>
+            <img src="images/hallmark_inspection.jpg" alt="Jeweler inspecting hallmark under magnification"
+              style="border: 1px solid var(--border-color); width: 100%;">
+          </div>
+          <div>
+            <span class="eyebrow">Consumer Transparency</span>
+            <h2 class="font-serif" style="font-size: 32px; margin-bottom: 14px;">The Hallmark &amp; Purity Guide</h2>
+            <p style="font-size: 14px; color: var(--text-muted); line-height: 1.7; margin-bottom: 20px;">
+              Precious metal hallmarks certify that an item has been assayed and adheres to defined purity standards:
+            </p>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; font-size: 13px;">
+              <div style="background: var(--bg-subtle); padding: 12px; border: 1px solid var(--border-color);">
+                <strong>22K Gold (916):</strong> 91.6% pure gold, prized for saturated color and traditional filigree
+                craft.
+              </div>
+              <div style="background: var(--bg-subtle); padding: 12px; border: 1px solid var(--border-color);">
+                <strong>18K Gold (750):</strong> 75.0% pure gold, prized worldwide for durability and daily wear rings.
+              </div>
+              <div style="background: var(--bg-subtle); padding: 12px; border: 1px solid var(--border-color);">
+                <strong>925 Sterling Silver:</strong> 92.5% pure silver with alloy for tensile strength and shine.
+              </div>
+              <div style="background: var(--bg-subtle); padding: 12px; border: 1px solid var(--border-color);">
+                <strong>10x Loupe Inspection:</strong> Examine stamps with our jewelers during your showroom visit.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VISIT OUR STORE ==================== -->
+  <section id="visit" class="section" style="background: var(--dark-panel); color: #ffffff;">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center;">
+        <div>
+          <span class="eyebrow" style="color: var(--gold-accent);">Physical Showroom</span>
+          <h2 class="font-serif" style="font-size: 38px; color: #ffffff; margin-bottom: 16px;">Visit Our Atelier in
+            Person</h2>
+          <p style="color: #a8a29e; font-size: 15px; line-height: 1.7; margin-bottom: 28px;">
+            Jewelry is tactile. Feel the physical weight in your palm, inspect hallmark markings under calibrated
+            magnification, and consult directly with our goldsmiths.
+          </p>
+
+          <div
+            style="border-top: 1px solid #292524; border-bottom: 1px solid #292524; padding: 20px 0; margin-bottom: 28px; font-size: 14px; line-height: 1.8;">
+            <p><strong>📍 Address:</strong> <span class="js-shop-address">[CITY, COUNTRY; STREET ADDRESS]</span></p>
+            <p><strong>🕒 Hours:</strong> <span class="js-shop-hours">[OPENING HOURS]</span></p>
+            <p><strong>📞 Phone / WhatsApp:</strong> <span class="js-shop-phone">[PHONE / WHATSAPP]</span></p>
+            <p><strong>✉️ Email:</strong> <span class="js-shop-email">[EMAIL]</span></p>
+          </div>
+
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <button class="btn-primary" style="background: var(--gold-accent); color: #1c1917;"
+              onclick="window.openInquiryModal()">
+              Schedule Private Viewing
+            </button>
+            <a href="#contact" class="btn-secondary"
+              style="background: transparent; color: #ffffff; border-color: #57534e;">
+              Contact Showroom
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <img src="images/showroom_interior.jpg" alt="Interior of boutique jewelry showroom"
+            style="border: 1px solid #292524; width: 100%;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT FORM ==================== -->
+  <section id="contact" class="section">
+    <div class="container" style="max-width: 700px;">
+      <div class="section-header">
+        <span class="eyebrow">Customer Guidance</span>
+        <h2 class="section-title font-serif">Contact Our Atelier</h2>
+        <p class="section-desc">Have questions about piece sizing, hallmark verification, or planning your visit? We are
+          delighted to assist.</p>
+      </div>
+
+      <div
+        style="background: #ffffff; border: 1px solid var(--border-color); padding: 36px; border-radius: var(--radius);">
+        <form id="contact-page-form" onsubmit="event.preventDefault(); window.openInquiryModal();">
+          <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 20px; text-align: center;">
+            Click below to open our direct inquiry form or contact us via WhatsApp:
+          </p>
+          <div style="display: flex; justify-content: center; gap: 12px;">
+            <button type="button" class="btn-primary" onclick="window.openInquiryModal()">Open Inquiry Form</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h2 class="font-serif js-shop-name" style="font-size: 24px; color: #ffffff; margin-bottom: 12px;">[SHOP NAME]
+          </h2>
+          <p style="font-size: 13px; color: #a8a29e; line-height: 1.6; max-width: 320px;">
+            A physical boutique jewelry atelier dedicated to verified gold and silver craftsmanship. Unhurried viewings,
+            transparent hallmark examinations, and respectful customer service.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Showcase</h3>
+          <ul>
+            <li><a href="#collection" onclick="setFilter('All')">All Jewelry</a></li>
+            <li><a href="#collection" onclick="setFilter('Gold')">Gold Collection</a></li>
+            <li><a href="#collection" onclick="setFilter('Silver')">Silver Collection</a></li>
+            <li><a href="#hallmarks">Hallmark Guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="#visit">Visit Showroom</a></li>
+            <li><a href="#contact" onclick="window.openInquiryModal()">Product Inquiries</a></li>
+            <li><a href="#hallmarks">Purity Verification</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Location</h3>
+          <p style="font-size: 13px; color: #a8a29e; margin-bottom: 8px;" class="js-shop-address">[CITY, COUNTRY; STREET
+            ADDRESS]</p>
+          <p style="font-size: 13px; color: #a8a29e; margin-bottom: 8px;" class="js-shop-hours">[OPENING HOURS]</p>
+          <p style="font-size: 13px; color: #a8a29e;" class="js-shop-phone">[PHONE / WHATSAPP]</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> <span class="js-shop-name">[SHOP NAME]</span>. Physical store showcase.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PRODUCT DETAIL MODAL ==================== -->
+  <div id="detail-modal" class="modal-overlay">
+    <div class="modal-content" style="max-width: 750px;">
+      <button class="modal-close" onclick="window.closeDetailModal()">✕</button>
+      <div id="detail-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ==================== INQUIRY MODAL ==================== -->
+  <div id="inquiry-modal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" onclick="window.closeInquiryModal()">✕</button>
+
+      <div id="inquiry-form-container">
+        <span class="eyebrow">Showroom Consultation</span>
+        <h2 class="font-serif" style="font-size: 24px; margin-bottom: 8px;">Enquire About a Piece</h2>
+        <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 20px;">
+          Our staff will reply regarding availability, hallmark details, or private viewing appointments.
+        </p>
+
+        <form id="inquiry-form">
+          <div class="form-group">
+            <label for="inquiry-name">Full Name *</label>
+            <input type="text" id="inquiry-name" required placeholder="e.g. Eleanor Vance">
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-contact">Email or Phone *</label>
+            <input type="text" id="inquiry-contact" required placeholder="client@example.com or +1 (555) 000-0000">
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-product">Regarding Piece</label>
+            <select id="inquiry-product"></select>
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-message">Your Message *</label>
+            <textarea id="inquiry-message" rows="3" required
+              placeholder="Let us know how we can assist you..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%;">Submit Inquiry</button>
+        </form>
+      </div>
+
+      <div id="inquiry-success-container" style="display: none; text-align: center; padding: 20px 0;">
+        <span style="font-size: 40px;">✓</span>
+        <h3 class="font-serif" style="font-size: 24px; margin: 10px 0;">Inquiry Received with Gratitude</h3>
+        <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 16px;">
+          Your inquiry reference code is <strong id="inquiry-ref-id" style="color: var(--text-main);"></strong>.
+          Our team will be in touch shortly.
+        </p>
+        <button class="btn-secondary" onclick="window.closeInquiryModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="settings.js"></script>
+  <script src="catalog.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function setFilter(metal) {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        if (b.getAttribute('data-filter') === metal) b.click();
+      });
+    }
+  </script>
+</body>
+
+</html>
